@@ -1,0 +1,1 @@
+export function displayDay(value:string){return new Date(value.includes('T')?value:`${value}T12:00:00+05:30`).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kolkata'});}
